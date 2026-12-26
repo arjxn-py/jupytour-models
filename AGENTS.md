@@ -41,7 +41,7 @@ python3 -m venv .venv
 
 ## Write model.json
 
-It needs `name`, `lng`, `lat`, `license`, `author` and `source`. The position is where 0, 0 of the model is, with 6 decimals. Use `CC0` for a new model, and the name the person wants as the author.
+It needs `name`, `lng`, `lat`, `license`, `author` and `source`. Use the title of the article in the English Wikipedia as the name, without anything in brackets or after a comma. The position is where 0, 0 of the model is, with 6 decimals. Use `CC0` for a new model, and the name the person wants as the author.
 
 ## Look at it
 
