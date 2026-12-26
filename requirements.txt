@@ -1,0 +1,6 @@
+mapbox_earcut
+networkx
+numpy
+scipy
+shapely
+trimesh
