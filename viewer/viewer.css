@@ -74,4 +74,9 @@ main small {
   body {
     grid-template: 180px 1fr / 1fr;
   }
+
+  main small {
+    top: 12px;
+    bottom: auto;
+  }
 }
