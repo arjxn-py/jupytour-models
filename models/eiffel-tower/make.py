@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.append(str(Path(__file__).parents[2]))
-from shapes import around, beam, box, prism, save
+from shapes import around, beam, box, lattice, prism, save
 
 # Heights are from toureiffel.paris, and widths are from the outlines in OpenStreetMap.
 FIRST, SECOND, THIRD, ROOF, TOP = 57.6, 115.7, 276.1, 300, 330
@@ -26,14 +26,6 @@ def leg(z):
 
 def square(z, inner, outer):
     return [(inner, inner, z), (outer, inner, z), (outer, outer, z), (inner, outer, z)]
-
-
-def lattice(low, high, thick):
-    bars = [beam(a, b, thick * 1.7) for a, b in zip(low, high)]
-    for i in range(4):
-        j = (i + 1) % 4
-        bars += [beam(low[i], high[j], thick), beam(low[j], high[i], thick), beam(high[i], high[j], thick)]
-    return bars
 
 
 def heights(start, end, share):
