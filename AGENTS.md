@@ -19,7 +19,7 @@ A model is one folder in `models`. When it is merged, it goes online at `https:/
 
 ## Write make.py
 
-`shapes.py` has simple shapes: boxes, outlines pulled up, turned profiles, domes, windows and beams. Work in metres, with x to the east, y to the north and z up. It is easiest to build the front facing south, and to turn everything at the end with `save(..., turn=degrees)`, counter-clockwise.
+`shapes.py` has simple shapes: boxes, outlines pulled up, turned profiles, domes, windows and beams. Work in metres, with x to the east, y to the north and z up. It is easiest to build the front facing south, and to turn everything at the end with `save(..., turn=degrees)`, counter-clockwise. `mughal.py` has pointed arches, onion domes, chhatris and battlements, for buildings like the ones in Delhi.
 
 Good ones to start from:
 

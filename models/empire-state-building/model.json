@@ -1,8 +1,8 @@
 {
   "name": "Empire State Building",
-  "lng": -73.9856588,
-  "lat": 40.748442,
+  "lng": -73.985669,
+  "lat": 40.74842,
   "license": "CC0",
-  "author": "Yannick Simon",
-  "source": "https://3dmr.eu/model/106"
+  "author": "arjxn-py",
+  "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/empire-state-building"
 }
