@@ -107,6 +107,18 @@ def tube(points, radii, sides=12):
     return loft(rings)
 
 
+def wall(line, thick, low, high, aside=0):
+    """A wall along (x, y, ground) points, from low to high above the ground, and aside metres to the left."""
+    line = np.array(line, float)
+    along = np.gradient(line[:, :2], axis=0)
+    left = np.stack([-along[:, 1], along[:, 0]], axis=1) / np.linalg.norm(along, axis=1)[:, None]
+    rings = []
+    for (x, y, ground), way in zip(line, left):
+        near, far = (np.array([x, y]) + way * (aside + side * thick / 2) for side in (-1, 1))
+        rings.append([(*near, ground + low), (*far, ground + low), (*far, ground + high), (*near, ground + high)])
+    return loft(rings)
+
+
 def lattice(low, high, thick):
     """Crossed bars between two rings of points, with thicker bars at the corners."""
     bars = [beam(a, b, thick * 1.7) for a, b in zip(low, high)]
@@ -119,6 +131,12 @@ def lattice(low, high, thick):
 def row(mesh, places):
     """The same shape at several (x, y) places."""
     return [mesh.copy().apply_translation([*place, 0]) for place in places]
+
+
+def placed(shapes, at, turn):
+    """Shapes made around 0, 0, turned counter-clockwise and moved to (x, y, ground)."""
+    turning = trimesh.transformations.rotation_matrix(math.radians(turn), [0, 0, 1])
+    return [mesh.apply_transform(turning).apply_translation(at) for mesh in shapes]
 
 
 def around(mesh, times=4):

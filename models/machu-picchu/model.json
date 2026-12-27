@@ -1,0 +1,11 @@
+{
+  "name": "Machu Picchu",
+  "lng": -72.54556,
+  "lat": -13.16333,
+  "height": 6,
+  "followsLand": true,
+  "view": [-72.544822, -13.165103],
+  "license": "CC0",
+  "author": "arjxn-py, with outlines from OpenStreetMap",
+  "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/machu-picchu"
+}

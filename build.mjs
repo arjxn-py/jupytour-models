@@ -94,7 +94,7 @@ async function build(slug) {
   }
   await writeFile(`${SITE}/${slug}.glb`, file);
   console.log(`${slug}: ${Math.round(max[1])} m high, ${(file.length / 1e6).toFixed(2)} MB`);
-  return { ...about, height: Math.round(max[1]), footprint, model: `${slug}.glb` };
+  return { height: Math.round(max[1]), ...about, footprint, model: `${slug}.glb` };
 }
 
 await rm(SITE, { recursive: true, force: true });

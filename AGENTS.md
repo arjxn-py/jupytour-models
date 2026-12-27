@@ -27,6 +27,7 @@ Good ones to start from:
 - `models/hawa-mahal/make.py` is a front with many bays, measured in a photo
 - `models/jal-mahal/make.py` is a palace with four equal sides
 - `models/eiffel-tower/make.py` is made of iron bars
+- `models/great-wall-of-china/make.py` follows the land for a kilometre
 
 ```bash
 python3 -m venv .venv
@@ -42,6 +43,12 @@ python3 -m venv .venv
 ## Write model.json
 
 It needs `name`, `lng`, `lat`, `license`, `author` and `source`. Use the title of the article in the English Wikipedia as the name, without anything in brackets or after a comma. The position is where 0, 0 of the model is, with 6 decimals. Use `CC0` for a new model, and the name the person wants as the author.
+
+Three more fields are only for special places, such as `models/great-wall-of-china`:
+
+- `view`: where people stand to see it, as `[lng, lat]`. Without it, Jupytour looks for a free spot in front. Use it when that spot is wrong, for example in a canyon or when the front faces away.
+- `followsLand`: `true` for a long wall or a whole site on a hill. Its heights then start at the ground under 0, 0, and every part needs the height of the ground below it. `plan.json` in that folder shows how.
+- `height`: how high the building is above 0, 0, when the model is higher than that, such as a cliff around it.
 
 ## Look at it
 
