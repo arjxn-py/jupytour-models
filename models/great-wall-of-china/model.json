@@ -1,0 +1,11 @@
+{
+  "name": "Great Wall of China",
+  "lng": 116.56444,
+  "lat": 40.43139,
+  "height": 18,
+  "followsLand": true,
+  "view": [116.561077, 40.438987],
+  "license": "CC0",
+  "author": "arjxn-py, with outlines from OpenStreetMap",
+  "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/great-wall-of-china"
+}

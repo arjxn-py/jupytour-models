@@ -1,0 +1,10 @@
+{
+  "name": "Al-Khazneh",
+  "lng": 35.451554,
+  "lat": 30.322084,
+  "height": 39,
+  "view": [35.452157, 30.322285],
+  "license": "CC0",
+  "author": "arjxn-py",
+  "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/al-khazneh"
+}

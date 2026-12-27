@@ -1,0 +1,9 @@
+{
+  "name": "El Castillo",
+  "lng": -88.568642,
+  "lat": 20.682989,
+  "view": [-88.569045, 20.683857],
+  "license": "CC0",
+  "author": "arjxn-py",
+  "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/el-castillo"
+}
