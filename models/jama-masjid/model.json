@@ -2,6 +2,7 @@
   "name": "Jama Masjid",
   "lng": 77.232962,
   "lat": 28.650669,
+  "year": 1656,
   "license": "CC0",
   "author": "arjxn-py",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/jama-masjid"

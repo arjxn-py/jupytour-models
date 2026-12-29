@@ -2,6 +2,8 @@
   "name": "Red Fort",
   "lng": 77.238360,
   "lat": 28.655931,
+  "year": 1648,
+  "size": 110,
   "license": "CC0",
   "author": "arjxn-py",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/red-fort"

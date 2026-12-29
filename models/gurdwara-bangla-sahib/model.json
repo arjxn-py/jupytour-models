@@ -2,6 +2,7 @@
   "name": "Gurdwara Bangla Sahib",
   "lng": 77.209085,
   "lat": 28.626308,
+  "year": 1783,
   "license": "CC0",
   "author": "arjxn-py",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/gurdwara-bangla-sahib"
