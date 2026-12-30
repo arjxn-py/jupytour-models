@@ -2,6 +2,7 @@
   "name": "Connaught Place",
   "lng": 77.2197,
   "lat": 28.6328,
+  "year": 1933,
   "license": "CC0",
   "author": "arjxn-py, with outlines from OpenStreetMap",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/connaught-place"

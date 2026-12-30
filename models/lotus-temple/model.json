@@ -2,6 +2,7 @@
   "name": "Lotus Temple",
   "lng": 77.258617,
   "lat": 28.553362,
+  "year": 1986,
   "license": "CC0",
   "author": "arjxn-py",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/lotus-temple"

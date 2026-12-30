@@ -4,6 +4,7 @@
   "lat": 40.43139,
   "height": 18,
   "followsLand": true,
+  "size": 120,
   "view": [116.561077, 40.438987],
   "license": "CC0",
   "author": "arjxn-py, with outlines from OpenStreetMap",

@@ -2,6 +2,7 @@
   "name": "Jantar Mantar",
   "lng": 77.216604,
   "lat": 28.627030,
+  "year": 1724,
   "license": "CC0",
   "author": "arjxn-py",
   "source": "https://github.com/arjxn-py/jupytour-models/tree/main/models/jantar-mantar"
